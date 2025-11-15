@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="فرصة - منصة تربط بين أصحاب المشاريع والمستقلين في العالم العربي">
+    <title>فرصة - جسرك لعالم العمل الحر</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Loader -->
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <div class="logo-loader">
+                <svg width="80" height="80" viewBox="0 0 100 100">
+                    <path d="M30 70 Q50 30, 70 70" fill="url(#gradient1)" />
+                    <defs>
+                        <linearGradient id="gradient1" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#4DA8DA;stop-opacity:1" />
+                            <stop offset="50%" style="stop-color:#50C878;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#3FC1C9;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                </svg>
+            </div>
+            <div class="loading-text">جاري التحميل...</div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="nav-logo">
+                <svg width="40" height="40" viewBox="0 0 100 100">
+                    <path d="M30 70 Q50 30, 70 70" fill="url(#navGradient)" />
+                    <defs>
+                        <linearGradient id="navGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#4DA8DA;stop-opacity:1" />
+                            <stop offset="50%" style="stop-color:#50C878;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#3FC1C9;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <span class="logo-text">فرصة</span>
+            </div>
+            
+            <div class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link active">الرئيسية</a>
+                <a href="about.html" class="nav-link">من نحن</a>
+                <a href="services.html" class="nav-link">خدماتنا</a>
+                <a href="contact.html" class="nav-link">تواصل معنا</a>
+            </div>
+
+            <div class="nav-cta">
+                <a href="freelancer-register.html" class="btn btn-outline-nav">سجل كمستقل</a>
+                <a href="client-register.html" class="btn btn-primary-nav">سجل كعميل</a>
+            </div>
+
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-background">
+            <div class="gradient-bg"></div>
+            <div class="particles" id="particles"></div>
+        </div>
+        <div class="container hero-container">
+            <div class="hero-content fade-in-up">
+                <h1 class="hero-title">فرصة - جسرك لعالم العمل الحر</h1>
+                <p class="hero-subtitle">نربط أصحاب المشاريع بأفضل المستقلين، ونضمن حقوق الطرفين</p>
+                <div class="hero-buttons">
+                    <a href="freelancer-register.html" class="btn btn-large btn-primary">
+                        <i class="fas fa-user-plus"></i>
+                        سجل كمستقل
+                    </a>
+                    <a href="client-register.html" class="btn btn-large btn-secondary">
+                        <i class="fas fa-briefcase"></i>
+                        ابحث عن مستقلين
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image fade-in">
+                <div class="floating-card card-1">
+                    <i class="fas fa-code"></i>
+                    <span>تطوير المواقع</span>
+                </div>
+                <div class="floating-card card-2">
+                    <i class="fas fa-palette"></i>
+                    <span>تصميم</span>
+                </div>
+                <div class="floating-card card-3">
+                    <i class="fas fa-pen"></i>
+                    <span>كتابة</span>
+                </div>
+                <div class="floating-card card-4">
+                    <i class="fas fa-bullhorn"></i>
+                    <span>تسويق</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Service Section -->
+    <section class="section about-service">
+        <div class="container">
+            <div class="section-header fade-in-up">
+                <span class="section-badge">عن فرصة</span>
+                <h2 class="section-title">منصتك الموثوقة للعمل الحر</h2>
+            </div>
+            <div class="about-content">
+                <p class="about-text fade-in-up">Forsa هي منصة تربط بين أصحاب المشاريع والشركات مع أفضل المستقلين في مختلف المجالات. نحن نضمن حقوق الطرفين ونوفر بيئة آمنة وموثوقة لإنجاز المشاريع بجودة عالية.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="section how-it-works">
+        <div class="container">
+            <div class="section-header fade-in-up">
+                <span class="section-badge">كيف نعمل</span>
+                <h2 class="section-title">ثلاث خطوات بسيطة للبدء</h2>
+            </div>
+            <div class="steps-grid">
+                <div class="step-card fade-in-up" style="animation-delay: 0.1s">
+                    <div class="step-number">1</div>
+                    <div class="step-icon">
+                        <i class="fas fa-user-plus"></i>
+                    </div>
+                    <h3 class="step-title">التسجيل</h3>
+                    <p class="step-description">سجل كمستقل أو صاحب مشروع بخطوات بسيطة</p>
+                </div>
+                <div class="step-card fade-in-up" style="animation-delay: 0.2s">
+                    <div class="step-number">2</div>
+                    <div class="step-icon">
+                        <i class="fas fa-link"></i>
+                    </div>
+                    <h3 class="step-title">التواصل والربط</h3>
+                    <p class="step-description">نربطك بالطرف المناسب حسب احتياجاتك</p>
+                </div>
+                <div class="step-card fade-in-up" style="animation-delay: 0.3s">
+                    <div class="step-number">3</div>
+                    <div class="step-icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <h3 class="step-title">إنجاز العمل</h3>
+                    <p class="step-description">أنجز عملك ونضمن حقوق الجميع</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Forsa Section -->
+    <section class="section why-choose">
+        <div class="container">
+            <div class="section-header fade-in-up">
+                <span class="section-badge">لماذا فرصة</span>
+                <h2 class="section-title">مزايا تجعلنا الأفضل</h2>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit-card fade-in-up" style="animation-delay: 0.1s">
+                    <div class="benefit-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 class="benefit-title">ضمان حقوق الطرفين</h3>
+                    <p class="benefit-description">نضمن حقوق المستقلين والعملاء من خلال نظام آمن وموثوق</p>
+                </div>
+                <div class="benefit-card fade-in-up" style="animation-delay: 0.2s">
+                    <div class="benefit-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3 class="benefit-title">فريق دعم متواصل</h3>
+                    <p class="benefit-description">فريق دعم جاهز لمساعدتك في أي وقت</p>
+                </div>
+                <div class="benefit-card fade-in-up" style="animation-delay: 0.3s">
+                    <div class="benefit-icon">
+                        <i class="fas fa-percent"></i>
+                    </div>
+                    <h3 class="benefit-title">عمولة منافسة</h3>
+                    <p class="benefit-description">نسبة عمولة عادلة ومنافسة للجميع</p>
+                </div>
+                <div class="benefit-card fade-in-up" style="animation-delay: 0.4s">
+                    <div class="benefit-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3 class="benefit-title">سرعة في الربط</h3>
+                    <p class="benefit-description">نربطك بأفضل المواهب أو المشاريع بسرعة</p>
+                </div>
+                <div class="benefit-card fade-in-up" style="animation-delay: 0.5s">
+                    <div class="benefit-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3 class="benefit-title">جودة مضمونة</h3>
+                    <p class="benefit-description">نضمن جودة العمل المقدم</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="section statistics">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card fade-in-up" style="animation-delay: 0.1s">
+                    <div class="stat-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="stat-number" data-target="500">0</div>
+                    <div class="stat-label">مستقل محترف</div>
+                </div>
+                <div class="stat-card fade-in-up" style="animation-delay: 0.2s">
+                    <div class="stat-icon">
+                        <i class="fas fa-project-diagram"></i>
+                    </div>
+                    <div class="stat-number" data-target="1000">0</div>
+                    <div class="stat-label">مشروع منجز</div>
+                </div>
+                <div class="stat-card fade-in-up" style="animation-delay: 0.3s">
+                    <div class="stat-icon">
+                        <i class="fas fa-smile"></i>
+                    </div>
+                    <div class="stat-number" data-target="300">0</div>
+                    <div class="stat-label">عميل راضي</div>
+                </div>
+                <div class="stat-card fade-in-up" style="animation-delay: 0.4s">
+                    <div class="stat-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div class="stat-number" data-target="98">0</div>
+                    <span class="stat-suffix">%</span>
+                    <div class="stat-label">نسبة الرضا</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section testimonials">
+        <div class="container">
+            <div class="section-header fade-in-up">
+                <span class="section-badge">آراء العملاء</span>
+                <h2 class="section-title">ماذا يقول عملاؤنا</h2>
+            </div>
+            <div class="testimonials-slider" id="testimonialsSlider">
+                <div class="testimonial-card active">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"فرصة ساعدتني في الحصول على مشاريع رائعة وضمنت حقوقي المالية بشكل كامل"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">أ</div>
+                        <div class="author-info">
+                            <h4 class="author-name">أحمد محمد</h4>
+                            <p class="author-role">مصمم جرافيك</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"وجدت أفضل المستقلين من خلال فرصة، الخدمة ممتازة والدعم رائع"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">س</div>
+                        <div class="author-info">
+                            <h4 class="author-name">سارة علي</h4>
+                            <p class="author-role">صاحبة شركة تسويق</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"المنصة احترافية والتعامل سهل وآمن، أنصح بها بشدة"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">خ</div>
+                        <div class="author-info">
+                            <h4 class="author-name">خالد عبدالله</h4>
+                            <p class="author-role">مطور مواقع</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="slider-dots" id="sliderDots">
+                <span class="dot active" data-slide="0"></span>
+                <span class="dot" data-slide="1"></span>
+                <span class="dot" data-slide="2"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section class="section cta-section">
+        <div class="container">
+            <div class="cta-content fade-in-up">
+                <h2 class="cta-title">ابدأ رحلتك مع فرصة اليوم!</h2>
+                <p class="cta-subtitle">انضم إلى مئات المستقلين والعملاء الذين يثقون بنا</p>
+                <div class="cta-buttons">
+                    <a href="freelancer-register.html" class="btn btn-large btn-white">
+                        <i class="fas fa-user-plus"></i>
+                        سجل كمستقل
+                    </a>
+                    <a href="client-register.html" class="btn btn-large btn-outline-white">
+                        <i class="fas fa-briefcase"></i>
+                        سجل كعميل
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <svg width="40" height="40" viewBox="0 0 100 100">
+                            <path d="M30 70 Q50 30, 70 70" fill="url(#footerGradient)" />
+                            <defs>
+                                <linearGradient id="footerGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#4DA8DA;stop-opacity:1" />
+                                    <stop offset="50%" style="stop-color:#50C878;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#3FC1C9;stop-opacity:1" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                        <span>فرصة</span>
+                    </div>
+                    <p class="footer-description">منصتك الموثوقة للعمل الحر في العالم العربي</p>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">روابط سريعة</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="about.html">من نحن</a></li>
+                        <li><a href="services.html">خدماتنا</a></li>
+                        <li><a href="contact.html">تواصل معنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">للمستقلين والعملاء</h4>
+                    <ul class="footer-links">
+                        <li><a href="freelancer-register.html">التسجيل كمستقل</a></li>
+                        <li><a href="client-register.html">التسجيل كعميل</a></li>
+                        <li><a href="services.html">التخصصات المتاحة</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-title">تواصل معنا</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-envelope"></i> info@forsa.com</li>
+                        <li><i class="fas fa-phone"></i> +966 XX XXX XXXX</li>
+                    </ul>
+                    <div class="footer-social">
+                        <a href="https://www.facebook.com/share/1ZP7qzHeXM/" target="_blank" class="social-link">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Forsa. جميع الحقوق محفوظة</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="app.js"></script>
+</body>
+</html>
